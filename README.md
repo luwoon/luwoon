@@ -1,28 +1,27 @@
 <div align="center">
-  ### Hi there! I'm Lu Woon.👋
-  * Data analyst in Singapore*
-  <br/>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://github.io">
-    <img src="https://shields.io" alt="Website" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
+
+  ### Hi, I'm Lu Woon!👋
+
+  *Microsoft Certified Data Analyst with experience in law enforcement and the oil and gas industry*
+
+  [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/) · [Email](mailto:YOUR-EMAIL@example.com) · [Resume](path/to/your-file.pdf)
+
 </div>
-<!--
-**luwoon/luwoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌷 About
+
+With over 4.5 years of experience in data analytics and visualisation, I am proficient in a range of relevant tools and skillsets, including SQL, Power BI, Git, Tableau, Agile Methodologies, and MS tools. 
+
+In my free time, I enjoy reading and learning about the world. I am also a classical pianist and violist and enjoy performing with local orchestras!
+
+---
+
+### ✨ Selected Work
+
+* 🌸 **[Project Name](#)** — End-to-end medallion pipeline automating Silver-to-Gold data transformations.
+* 🪴 **[Digital Knowledge Garden](https://github.io)** — A dark-mode personal notes space built with interactive topic navigation.
+* 🎀 **[Project Name](#)** — Automated KPI reporting and operational analytics workflow.
+
+---
