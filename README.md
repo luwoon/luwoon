@@ -21,7 +21,7 @@ In my free time, I enjoy reading and learning about the world. I am also a class
 ### ✨ Selected Work
 
 * 🌸 **[Project Name](#)** — End-to-end medallion pipeline automating Silver-to-Gold data transformations.
-* 🪴 **[Digital Knowledge Garden](https://github.io)** — A dark-mode personal notes space built with interactive topic navigation.
+* 🪴 **[Digital Knowledge Garden](https://luwoon.github.io)** — Notes from the books I have read and courses I have attended. Also my first published attempt at vibe coding! 
 * 🎀 **[Project Name](#)** — Automated KPI reporting and operational analytics workflow.
 
 ---
