@@ -4,7 +4,7 @@
 
   *Microsoft Certified Data Analyst with experience in law enforcement and the oil and gas industry*
 
-  [LinkedIn](https://www.linkedin.com/in/pangluwoon/) · [Email](mailto:pangluwoon@gmail.com) · [Resume](./Resume%-%Pang%Lu%Woon.pdf)
+  [LinkedIn](https://www.linkedin.com/in/pangluwoon/) · [Email](mailto:pangluwoon@gmail.com) · [Resume](./Resume%20-%20Pang%20Lu%20Woon.pdf)
 
 </div>
 
