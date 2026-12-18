@@ -6,6 +6,8 @@
 
   [LinkedIn](https://www.linkedin.com/in/pangluwoon/) · [Email](mailto:pangluwoon@gmail.com) · [Resume](./Resume%20-%20Pang%20Lu%20Woon.pdf)
 
+  <img src="./night-desk.gif" alt="A cozy pixel-art desk at night with a sleeping ginger cat by a moonlit window" width="720"/>
+
 </div>
 
 <br/>
